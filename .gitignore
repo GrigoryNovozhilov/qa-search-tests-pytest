@@ -1,3 +1,4 @@
+# .gitignore
 # Python
 __pycache__/
 *.py[cod]
@@ -6,9 +7,23 @@ __pycache__/
 .Python
 env/
 venv/
+.venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Отчеты
+report.html
+*.html
+
+# Операционные системы
+.DS_Store
+Thumbs.db
 
 # IDE
 .vscode/
@@ -16,11 +31,10 @@ venv.bak/
 *.swp
 *.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Логи
+*.log
 
-# Результаты тестов
-/screenshots/
-/logs/
-/reports/
+# ChromeDriver (если положили в проект)
+chromedriver.exe
+chromedriver
+geckodriver

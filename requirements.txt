@@ -1,0 +1,4 @@
+selene==2.0.0b11
+selenium==4.15.0
+pytest==7.4.3
+pytest-html==4.1.1
